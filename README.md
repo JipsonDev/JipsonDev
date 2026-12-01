@@ -10,7 +10,8 @@
 ## Sobre mí
 
 - 💼 Más de 5 años creando aplicaciones web y móviles para operaciones de negocio y atención al cliente.
-- 🎓 Ingeniería en Software, ULEAM (Chone, Ecuador).
+- 🎓 Ingeniero en Software graduado de la ULEAM (Chone, Ecuador).
+- 🌐 Portafolio: [jipsondev.j5z.xyz](https://jipsondev.j5z.xyz/)
 - ⚙️ APIs REST, bases de datos SQL, automatización con n8n y pruebas de software (Postman, k6, Selenium).
 - 📍 Abierto a trabajo remoto, híbrido o presencial.
 

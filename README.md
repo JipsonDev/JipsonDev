@@ -24,11 +24,8 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [Morena Mía](https://github.com/JipsonDev/morena-mia-restaurant) | Sistema de gestión para restaurante: administración, cocina, meseros y caja, con PWA instalable | Node.js · Express · React · Expo · MySQL |
 | [LevelUp Chone](http://www.levelupecu.com/) | Sitio web de LevelUp: cursos de inglés, tutorías, desarrollo web y soluciones educativas, con formulario de contacto y WhatsApp | WordPress |
 | [BarberShop](https://barbershop.j5z.xyz/) | Tienda en línea de productos de barbería: catálogo por categorías, carrito, pagos con tarjeta y cotizaciones por WhatsApp | WordPress · WooCommerce |
-| Mi Taxi *(privado)* | App móvil para pasajeros y conductores con mapa, flujo de viaje y direcciones guardadas | React Native · Expo · TypeScript · Supabase |
-| [KuroPanelStudio](https://github.com/JipsonDev/KuroPanelStudio) | Editor de escritorio para OCR, traducción, limpieza con LaMa y typeo de manhua, manhwa y manga | Python |
-| [ToqueSOS](https://github.com/JipsonDev/ToqueSOS) | App Android de seguridad: llamada de emergencia activada con la huella, incluso con la pantalla bloqueada | Kotlin · Android |
+| Mi Taxi *(código privado)* | App móvil para pasajeros y conductores con mapa, flujo de viaje y direcciones guardadas | React Native · Expo · TypeScript · Supabase |
 
 <p align="center">💬 ¿Tienes una vacante o un proyecto? Escríbeme a <a href="mailto:jipsonalava20@gmail.com">jipsonalava20@gmail.com</a></p>

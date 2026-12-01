@@ -27,5 +27,6 @@
 | [LevelUp Chone](http://www.levelupecu.com/) | Sitio web de LevelUp: cursos de inglés, tutorías, desarrollo web y soluciones educativas, con formulario de contacto y WhatsApp | WordPress |
 | [BarberShop](https://barbershop.j5z.xyz/) | Tienda en línea de productos de barbería: catálogo por categorías, carrito, pagos con tarjeta y cotizaciones por WhatsApp | WordPress · WooCommerce |
 | Mi Taxi *(código privado)* | App móvil para pasajeros y conductores con mapa, flujo de viaje y direcciones guardadas | React Native · Expo · TypeScript · Supabase |
+| Asistente virtual para citas médicas *(proyecto de titulación, ULEAM 2026)* | Agendamiento automático de citas médicas por WhatsApp con flujos integrados a Google Calendar y Google Sheets | n8n · WhatsApp · Google APIs |
 
 <p align="center">💬 ¿Tienes una vacante o un proyecto? Escríbeme a <a href="mailto:jipsonalava20@gmail.com">jipsonalava20@gmail.com</a></p>
